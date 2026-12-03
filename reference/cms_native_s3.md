@@ -3,7 +3,7 @@
 **\[experimental\]** Native files (i.e. files as provided by suppliers)
 are hosted with the [Amazon Simple Storage Service
 (s3)](https://aws.amazon.com/s3/). This function generates a
-[`paws.storage::s3()`](https://paws-r.r-universe.dev/paws.storage/reference/s3.html)
+[`paws.storage::s3()`](https://rdrr.io/pkg/paws.storage/man/s3.html)
 object, that can be used to navigate and download these files.
 
 ## Usage
@@ -93,7 +93,7 @@ cms_native_s3(
 ## Value
 
 Returns a
-[`paws.storage::s3()`](https://paws-r.r-universe.dev/paws.storage/reference/s3.html)
+[`paws.storage::s3()`](https://rdrr.io/pkg/paws.storage/man/s3.html)
 object, specifically representing the service that hosts Copernicus
 Marine native data.
 

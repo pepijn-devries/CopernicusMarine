@@ -2,6 +2,8 @@
 
 ## CopernicusMarine v0.5.0
 
+CRAN release: 2026-10-13
+
 - Fix for issue
   [202](https://github.com/pepijn-devries/CopernicusMarine/issues/202)
 - Fixed quirk resulting from update in `paws.common`.
