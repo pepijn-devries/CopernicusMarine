@@ -71,6 +71,8 @@ cms_products_list2 <- function(...) {
   clients <- cms_get_client_info()
   clients$catalogues[[1]]$idMapping |>
     httr2::request() |>
+    httr2::req_headers(`Accept-Encoding` = "identity") |>
+    httr2::req_options(http_content_decoding = FALSE) |>
     httr2::req_perform() |>
     httr2::resp_body_json()
 }

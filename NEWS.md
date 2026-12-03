@@ -1,3 +1,8 @@
+CopernicusMarine v0.5.1
+-------------
+
+ * Fixes in order to comply with CRAN policy
+
 CopernicusMarine v0.5.0
 -------------
 
