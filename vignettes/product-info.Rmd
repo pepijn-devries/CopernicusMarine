@@ -12,7 +12,15 @@ knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
+library(CopernicusMarine)
 eval_chunks <- curl::has_internet()
+if (eval_chunks) {
+  eval_chunks <- tryCatch({
+    cms_products_list()
+    cms_products_list2()
+    TRUE
+  }, error = \(e) FALSE)
+}
 ```
 
 Before you start downloading data, you first need to know which
